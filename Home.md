@@ -3,10 +3,15 @@
 # About EKube
 What is EKube?
 
-I am sometimes a little bit frustrated when using `kubectl` - get lost in konfigurations...
+I am sometimes a little bit frustrated when using `kubectl` - getting lost in configurations... and
+wanted a eclipse integration showing an overview of the most relevant parts. For more details etc. `kubectl` 
+shall be still the tool of choice.
 
-The plugin shall at least bring up possibility to connect to existing clusters without `kubectl´
-and show the most relevant parts (tenants, namespaces,pods, services,...) inside a tree (KubernetesExplorer)
+# Features
+- connect to context defined in kubectl
+- configure location of kube config file
+- Kubernetes Explorer view show tree containing most relevant parts (context,namespace,services,pods,network,configmaps,volumes)
 
+## Planned
 Also - at least for a selected namespace - there shall be the possiblity to generate a plantuml overview for the namespace
 (which pod has which node, how many replicas etc.)
