@@ -7,6 +7,8 @@ I am sometimes a little bit frustrated when using `kubectl` - getting lost in co
 wanted a eclipse integration showing an overview of the most relevant parts. For more details etc. `kubectl` 
 shall be still the tool of choice.
 
+It uses [fabric8io kubernetes client](https://github.com/fabric8io/kubernetes-client) to gather information.
+
 # Features
 - connect to context defined in kubectl
 - configure location of kube config file
