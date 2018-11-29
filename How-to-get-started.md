@@ -1,6 +1,8 @@
 - you need a well configured KubeConfig file
 - open the "Kubernetes explorer view"
-- Press the "Connect to kubernetes" button inside the toolbar
+- (change 0.1.0 to 0.2.0: "Connect to kubernetes" button inside the toolbar was removed)
+- click on "switch context" toolbar item and a context selection dialog appears. Select your wanted context and press OK
 ![screenshot1](https://user-images.githubusercontent.com/11644753/49035027-e4828880-f1b3-11e8-9386-50f88da15bfd.png)
-- now the current context defined in kubeconfig file will be shown
-- to switch context, use switch action in explorer, will not change kubeconfig file
+- now the selected context defined in kubeconfig file will be shown in kubernetes explorer
+- switching context in ekube DOES NEVER change kubeconfig file. so when using kubectl at console you got still the 
+  setup from console and no changes!
