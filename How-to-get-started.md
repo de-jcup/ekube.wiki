@@ -1,3 +1,8 @@
+# Install by eclipse marketplace
+Install from eclipse marketpalce at https://marketplace.eclipse.org/content/ekube or install per drag and drop :
+
+[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=4389071 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
+
 # Connect to wanted kubernetes context
 - you need a well configured KubeConfig file
 - open the "Kubernetes explorer view"
