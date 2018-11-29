@@ -1,3 +1,4 @@
+# Connect to wanted kubernetes context
 - you need a well configured KubeConfig file
 - open the "Kubernetes explorer view"
 - (change 0.1.0 to 0.2.0: green marked "Connect to kubernetes" button inside the toolbar was removed)
@@ -6,3 +7,9 @@
 - now the selected context defined in kubeconfig file will be shown in kubernetes explorer
 - switching context in ekube DOES NEVER change kubeconfig file. so when using kubectl at console you got still the 
   setup from console and no changes!
+
+# Show details as yaml
+Just doubleclick on an element which supports meta informatino - e.g. a `Service` or a `Pod`. Your editor associated
+with `.yaml` files will open a temporary yaml presentation.
+
+If you have no yaml editor installed you can install https://marketplace.eclipse.org/content/yaml-editor 
