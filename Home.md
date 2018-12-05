@@ -18,6 +18,3 @@ It uses [fabric8io kubernetes client](https://github.com/fabric8io/kubernetes-cl
 - Kubernetes Explorer view show tree containing most relevant parts (context,namespace,services,pods,network,configmaps,volumes)
 - double click on parts containing meta information shows them inside yaml editor
 
-## Planned
-Also - at least for a selected namespace - there shall be the possiblity to generate a plantuml overview for the namespace
-(which pod has which node, how many replicas etc.)
