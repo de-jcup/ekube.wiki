@@ -33,3 +33,5 @@ It uses [fabric8io kubernetes client](https://github.com/fabric8io/kubernetes-cl
     keys with decoded base64 content
   - deployments, pods with problems are shown with error markers
   - locked/unaccessible elements are shown with lock icon
+  - get lock tails form pods
+    (shows log inside eclipse editor associated with .log files)
