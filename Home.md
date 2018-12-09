@@ -13,8 +13,23 @@ shall be still the tool of choice.
 It uses [fabric8io kubernetes client](https://github.com/fabric8io/kubernetes-client) to gather information.
 
 # Features
-- connect to context defined in kubectl
-- configure location of kube config file
-- Kubernetes Explorer view show tree containing most relevant parts (context,namespace,services,pods,network,configmaps,volumes)
-- double click on parts containing meta information shows them inside yaml editor
-
+- connect to a context defined in a kuberenetes config file
+  (location of kube config file is configurable)
+- `Kubernetes Explorer` view 
+  - show tree containing
+    - used context
+    - namespace(s)
+       - services
+       - deployments
+       - pods
+       - nodes
+       - networks
+       - config maps
+       - secrets
+       - volumes
+  - refresh actions on dedicated tree elements
+  - double click on parts containing metainformation will be shown as a temporary YAML file inside yaml editor
+  - secrets _(undeployed, comes with v0.4.0)_ have own context menu action to show 
+    keys with decoded base64 content
+  - deployments, pods with problems are shown with error markers
+  - locked/unaccessible elements are shown with lock icon
