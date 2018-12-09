@@ -1,4 +1,4 @@
-# Welcome to the ekube wiki!
+# Welcome to the EKube wiki!
 
 **Attention:** Currently the project is on a early development state and is marked as `Alpha`.
 But all actions are read only so you can test the plugin without harming your cluster...
