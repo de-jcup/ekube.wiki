@@ -18,3 +18,7 @@ Just doubleclick on an element which supports meta informatino - e.g. a `Service
 with `.yaml` files will open a temporary yaml presentation.
 
 If you have no yaml editor installed you can install https://marketplace.eclipse.org/content/yaml-editor 
+
+# Show secret content
+Use context action on a secret as shown in next picture:
+![screenshot about showing secret data base64 decoded](https://user-images.githubusercontent.com/11644753/50212267-e71f6a80-037a-11e9-87ec-a2756707bb12.png)
